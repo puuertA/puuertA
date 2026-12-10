@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="250" viewBox="0 0 580 250" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">AnomTalk</title>
+  <desc id="description">Chat anônimo em tempo real com salas temporárias, Next.js, TypeScript e Socket.io. Fonte: https://github.com/puuertA/anomtalk. Elementos gráficos ilustrativos.</desc>
+  <style>text { font-family: Arial, Helvetica, sans-serif; }</style>
+  <rect x="0.5" y="0.5" width="579" height="249" rx="20" fill="#22263b" stroke="#304157"/>
+  <text x="28" y="34" fill="#c3b5ec" font-size="14" font-weight="400">Conversas em tempo real</text>
+  <text x="28" y="78" fill="#edf3fa" font-size="36" font-weight="700">AnomTalk</text>
+  <text x="28" y="110" fill="#dce5f0" font-size="17" font-weight="400">Chat anônimo, salas temporárias</text>
+  <text x="28" y="135" fill="#aab8cb" font-size="17" font-weight="400">e mensagens via Socket.io.</text>
+  <rect x="28" y="160" width="75.1" height="28" rx="8" fill="#091522" stroke="#304157"/>
+  <text x="40" y="179" fill="#dce5f0" font-size="13" font-weight="400">Next.js</text>
+  <rect x="111.1" y="160" width="97.0" height="28" rx="8" fill="#091522" stroke="#304157"/>
+  <text x="123.1" y="179" fill="#dce5f0" font-size="13" font-weight="400">TypeScript</text>
+  <rect x="216.1" y="160" width="89.7" height="28" rx="8" fill="#091522" stroke="#304157"/>
+  <text x="228.1" y="179" fill="#dce5f0" font-size="13" font-weight="400">Socket.io</text>
+  <text x="28" y="223" fill="#c3b5ec" font-size="14" font-weight="700">Ver projeto</text>
+  <path d="M 111 214 h 9 v 9 M 111 223 l 9 -9" stroke="#c3b5ec" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="440" y="42" width="108" height="38" rx="12" fill="#373c57" stroke="none"/>
+  <rect x="466" y="90" width="86" height="38" rx="12" fill="#645d89" stroke="none"/>
+  <rect x="440" y="138" width="68" height="32" rx="12" fill="#373c57" stroke="none"/>
+  <rect x="456" y="58" width="5" height="5" rx="2" fill="#c3b5ec" stroke="none"/>
+  <rect x="472" y="58" width="5" height="5" rx="2" fill="#c3b5ec" stroke="none"/>
+  <rect x="488" y="58" width="5" height="5" rx="2" fill="#c3b5ec" stroke="none"/>
+  <path d="M 482 109 h 48 M 456 154 h 35" stroke="#d6cee9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="276" viewBox="0 0 1000 276" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">BasiliskScan — projeto em destaque</title>
+  <desc id="description">CLI em Python para analisar dependências e vulnerabilidades, com base offline e relatórios HTML. Fonte: https://github.com/puuertA/BasiliskScan. Elementos gráficos ilustrativos.</desc>
+  <style>text { font-family: Arial, Helvetica, sans-serif; }</style>
+  <rect x="0.5" y="0.5" width="999" height="275" rx="20" fill="#102839" stroke="#304157"/>
+  <rect x="28" y="26" width="4" height="16" rx="2" fill="#79d7e8" stroke="none"/>
+  <text x="42" y="39" fill="#79d7e8" font-size="15" font-weight="400">Segurança de software · Em destaque</text>
+  <text x="28" y="94" fill="#edf3fa" font-size="48" font-weight="700">BasiliskScan</text>
+  <text x="28" y="128" fill="#dce5f0" font-size="18" font-weight="400">Dependências sob análise. Vulnerabilidades à vista.</text>
+  <text x="28" y="154" fill="#aab8cb" font-size="17" font-weight="400">Análise via CLI, base offline e relatórios HTML.</text>
+  <rect x="28" y="181" width="67.8" height="28" rx="8" fill="#091522" stroke="#304157"/>
+  <text x="40" y="200" fill="#dce5f0" font-size="13" font-weight="400">Python</text>
+  <rect x="103.8" y="181" width="45.9" height="28" rx="8" fill="#091522" stroke="#304157"/>
+  <text x="115.8" y="200" fill="#dce5f0" font-size="13" font-weight="400">CLI</text>
+  <rect x="157.7" y="181" width="89.7" height="28" rx="8" fill="#091522" stroke="#304157"/>
+  <text x="169.7" y="200" fill="#dce5f0" font-size="13" font-weight="400">Segurança</text>
+  <text x="28" y="246" fill="#79d7e8" font-size="14" font-weight="700">Ver projeto</text>
+  <path d="M 111 237 h 9 v 9 M 111 246 l 9 -9" stroke="#79d7e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="628" y="28" width="344" height="220" rx="14" fill="#091522" stroke="#304157"/>
+  <rect x="628" y="28" width="344" height="36" rx="14" fill="#1b3346" stroke="none"/>
+  <rect x="628" y="48" width="344" height="16" rx="0" fill="#1b3346" stroke="none"/>
+  <text x="646" y="52" fill="#aab8cb" font-size="13" font-weight="400" style="font-family: Consolas, monospace">Terminal / bscan</text>
+  <text x="648" y="97" fill="#b0d9a4" font-size="14" font-weight="400" style="font-family: Consolas, monospace">$ bscan scan --project ./app</text>
+  <rect x="648" y="121" width="5" height="5" rx="2" fill="#79d7e8" stroke="none"/>
+  <text x="665" y="131" fill="#dce5f0" font-size="15" font-weight="400">Descobrir dependências</text>
+  <rect x="648" y="153" width="5" height="5" rx="2" fill="#79d7e8" stroke="none"/>
+  <text x="665" y="163" fill="#dce5f0" font-size="15" font-weight="400">Consultar vulnerabilidades</text>
+  <rect x="648" y="185" width="5" height="5" rx="2" fill="#79d7e8" stroke="none"/>
+  <text x="665" y="195" fill="#dce5f0" font-size="15" font-weight="400">Gerar relatório HTML</text>
+  <text x="648" y="229" fill="#8ca0b8" font-size="12" font-weight="400" style="font-family: Consolas, monospace">OSV  /  NVD  /  Sonatype</text>
+</svg>
